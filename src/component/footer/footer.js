@@ -154,7 +154,7 @@ export default function Footer() {
                 <div className="container-fluid">
                     <div className="row">
                         <div className="col-12 websiteSignature">
-                            <p>
+                            <p className="text-center">
                                 Web Vibe by Harsh © {currentYear}. All Rights Reserved.
                             </p>
                         </div>
