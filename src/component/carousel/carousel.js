@@ -3,7 +3,7 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import sliderVector from "../../assets/images/vector/slidervector.png";
-import removeBg from "../../assets/images/heroProfilepng.png";
+import HarshLalwalaProfile from "../../assets/images/HarshLalwalaProfile.webp";
 import "../carousel/carousel.css";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -240,10 +240,12 @@ export default function Carousel() {
                 <div className="mainHero">
                   <img
                     ref={heroImageRef}
-                    src={removeBg}
+                    src={HarshLalwalaProfile}
                     className="img-fluid"
+                    width={390}
+                    height={520}
                     loading="lazy"
-                    alt="Harsh Lalwala"
+                    alt="Harsh Lalwala Profile"
                   />
                 </div>
               </div>

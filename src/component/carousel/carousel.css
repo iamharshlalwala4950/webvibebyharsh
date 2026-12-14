@@ -185,7 +185,7 @@
     z-index: 94;
     left: 50%;
     transform: translateX(-50%);
-    bottom: 0px;
+    bottom: -50px;
     pointer-events: none;
 }
 

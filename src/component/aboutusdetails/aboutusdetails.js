@@ -3,7 +3,7 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import "../aboutusdetails/aboutusdetails.css";
-import aboutmyImage from "../../assets/images/aboutme.jpg";
+import ParticleOrb from "../ParticleOrb/ParticleOrb";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -119,9 +119,7 @@ export default function Aboutusdetails() {
                      </div>
 
                      <div className="col-lg-6">
-                        <div className="myImage">
-                           <img ref={imageRef} src={aboutmyImage} alt="Harsh Lalwala About" className="img-fluid" loading="lazy" />
-                        </div>
+                        <ParticleOrb />
                      </div>
                   </div>
                </div>
