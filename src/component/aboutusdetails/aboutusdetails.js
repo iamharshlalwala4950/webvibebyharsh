@@ -9,8 +9,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 export default function Aboutusdetails() {
    const containerRef = useRef(null);
-   const imageRef = useRef(null);
-
+   
    useGSAP(
       () => {
          // 1. Master Entrance Timeline tied to Lenis ScrollTrigger
